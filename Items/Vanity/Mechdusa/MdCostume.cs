@@ -3,7 +3,6 @@ using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
 using Terraria;
 using Terraria.DataStructures;
-using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace BossesAsNPCs.Items.Vanity.Mechdusa
@@ -125,8 +124,9 @@ namespace BossesAsNPCs.Items.Vanity.Mechdusa
 			// Divide by ten to make the number increase every 10 frames.
 			// Modulo 3 to get 0, 1, or 2 for the frames.
 			// frameTimerStart is an offset to give variation (so both eyes aren't on the same frame).
-			// For some reason the hat racks animate faster than mannequins and players, but whatever.
-			Rectangle eyeFrame = eyeToDraw.Frame(1, 3, 0, (player.miscCounter + frameTimerStart) / 10 % 3);
+			// For some reason the hat racks animate faster than mannequins and players. Maybe because it has two heads it runs the player code twice?
+			int framerate = player.isHatRackDoll ? 20 : 10;
+			Rectangle eyeFrame = eyeToDraw.Frame(1, 3, 0, (player.miscCounter + frameTimerStart) / framerate % 3);
 
 			/*
 			if (Main.menuMode == 888) // Character select menu.

@@ -2130,7 +2130,7 @@ Mods: {
 					HateBiome: By the creators! I hate {BiomeName}!
 					LoveNPC: I have a instinctive duty to watch over {NPCName}.
 					LikeNPC: I like {NPCName}. They have a sturdy head on their shoulders.
-					DislikeNPC: Don't ask me if {NPCName} end up with their heads detached.
+					DislikeNPC: Don't ask me if {NPCName} ends up with their head detached.
 					HateNPC: I want to punch {NPCName} with the fury of the sun!
 					LikeNPC_Princess: Seeing {NPCName} puts a smile on my face.
 					Princess_LovesNPC: I see the good in all people, even {NPCName}!
