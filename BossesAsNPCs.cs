@@ -284,6 +284,7 @@ namespace BossesAsNPCs
 						"TheConfectionRebirth" => InternalCrossModSupportList.TheConfectionRebirth = false,
 						"CrystiliumMod" => InternalCrossModSupportList.CrystiliumMod = false,
 						"TheDepths" => InternalCrossModSupportList.TheDepths = false,
+						"TerraFumoverse" => InternalCrossModSupportList.TerraFumoverse = false,
 						// Other mods
 						"Wikithis" => InternalCrossModSupportList.Wikithis = false,
 						"ItemCheckBlacklist" => InternalCrossModSupportList.ItemCheckBlacklist = false,

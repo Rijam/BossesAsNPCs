@@ -409,6 +409,11 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(clickerClass, "StickyKeychain", npcString, 0.25f);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoKingSlime", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoNinja", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.KingSlime, NPCString.KingSlime, ModContent.NPCType<KingSlime>());
 				if (customShops.TryGetValue(NPCString.KingSlime, out List<ShopItem> value))
 				{
@@ -517,6 +522,11 @@ namespace BossesAsNPCs.NPCs
 					NPCHelper.SafelySetCrossModItem(avalon, "BloodyArrow", npcString, ShopConditions.WorldContagion(avalon));
 					NPCHelper.SafelySetCrossModItem(avalon, "ContagionSeeds", npcString, ShopConditions.WorldContagion(avalon));
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoEoC", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoEoC2", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.EyeofCthulhu, NPCString.EyeOfCthulhu, ModContent.NPCType<EyeOfCthulhu>());
 				if (customShops.TryGetValue(NPCString.EyeOfCthulhu, out List<ShopItem> value))
 				{
@@ -608,6 +618,10 @@ namespace BossesAsNPCs.NPCs
 					NPCHelper.SafelySetCrossModItem(secretsOfTheShadows, "PyramidKey", npcString);
 					NPCHelper.SafelySetCrossModItem(secretsOfTheShadows, "ToothAche", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoEoW", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.EaterofWorldsHead, NPCString.EaterOfWorlds, ModContent.NPCType<EaterOfWorlds>());
 				if (customShops.TryGetValue(NPCString.EaterOfWorlds, out List<ShopItem> value))
 				{
@@ -698,6 +712,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(secretsOfTheShadows, "PyramidKey", npcString);
 					NPCHelper.SafelySetCrossModItem(secretsOfTheShadows, "Vertebraeker", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoBoC", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.BrainofCthulhu, NPCString.BrainOfCthulhu, ModContent.NPCType<BrainOfCthulhu>());
 				if (customShops.TryGetValue(NPCString.BrainOfCthulhu, out List<ShopItem> value))
@@ -812,6 +830,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "Honeydrop", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoQueenBee", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.QueenBee, NPCString.QueenBee, ModContent.NPCType<QueenBee>());
 				if (customShops.TryGetValue(NPCString.QueenBee, out List<ShopItem> value))
 				{
@@ -918,6 +940,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(secretsOfTheShadows, "Baguette", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoSkeletron", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.SkeletronHead, NPCString.Skeletron, ModContent.NPCType<Skeletron>());
 				if (customShops.TryGetValue(NPCString.Skeletron, out List<ShopItem> value))
 				{
@@ -1004,6 +1030,10 @@ namespace BossesAsNPCs.NPCs
 				if (ModLoader.TryGetMod("StarsAbove", out Mod starsAbove) && InternalCrossModSupportList.StarsAbove)
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "MonsterTooth", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoDeerclops", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Deerclops, NPCString.Deerclops, ModContent.NPCType<Deerclops>());
 				if (customShops.TryGetValue(NPCString.Deerclops, out List<ShopItem> value))
@@ -1151,6 +1181,10 @@ namespace BossesAsNPCs.NPCs
 					NPCHelper.SafelySetCrossModItem(theDepths, "MidnightHorseshoe", npcString, 0.25f, ShopConditions.Master);
 					NPCHelper.SafelySetCrossModItem(theDepths, "ChasmeRelic", npcString, 1f, priceMulti: 5f, ShopConditions.Master);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoWoF", npcString, 10000);
+				}
 
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.WallofFlesh, NPCString.WallOfFlesh, ModContent.NPCType<WallOfFlesh>());
 
@@ -1229,6 +1263,10 @@ namespace BossesAsNPCs.NPCs
 				if (ModLoader.TryGetMod("StarsAbove", out Mod starsAbove) && InternalCrossModSupportList.StarsAbove)
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "YoumuHilt", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoQueenSlime", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.QueenSlimeBoss, NPCString.QueenSlime, ModContent.NPCType<QueenSlime>());
 				if (customShops.TryGetValue(NPCString.QueenSlime, out List<ShopItem> value))
@@ -1325,6 +1363,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(theConfectionRebirth, "NeapoliniteOre", npcString, priceDiv: 1f, priceMulti: 5f);
 					NPCHelper.SafelySetCrossModItem(theConfectionRebirth, "HallowedOre", npcString, priceDiv: 1f, priceMulti: 5f);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoDestroyer", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.TheDestroyer, NPCString.TheDestroyer, ModContent.NPCType<TheDestroyer>());
 				if (customShops.TryGetValue(NPCString.TheDestroyer, out List<ShopItem> value))
@@ -1428,6 +1470,11 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "Retilazer", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoRetinazer", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoRetinazer2", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Retinazer, NPCString.Retinazer, ModContent.NPCType<Retinazer>());
 				if (customShops.TryGetValue(NPCString.Retinazer, out List<ShopItem> value))
 				{
@@ -1530,6 +1577,11 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "Spazmatica", npcString);
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "CursedFlamesprayer", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoSpazmatism", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoSpazmatism2", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Spazmatism, NPCString.Spazmatism, ModContent.NPCType<Spazmatism>());
 				if (customShops.TryGetValue(NPCString.Spazmatism, out List<ShopItem> value))
@@ -1636,6 +1688,10 @@ namespace BossesAsNPCs.NPCs
 				if (ModLoader.TryGetMod("StarsAbove", out Mod starsAbove) && InternalCrossModSupportList.StarsAbove)
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "Rageblade", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoSkeletronPrime", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.SkeletronPrime, NPCString.SkeletronPrime, ModContent.NPCType<SkeletronPrime>());
 				if (customShops.TryGetValue(NPCString.SkeletronPrime, out List<ShopItem> value))
@@ -1758,6 +1814,11 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "DekuNut", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPlantera", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPlantera2", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Plantera, NPCString.Plantera, ModContent.NPCType<Plantera>());
 				if (customShops.TryGetValue(NPCString.Plantera, out List<ShopItem> value))
 				{
@@ -1835,6 +1896,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					// NPCHelper.SafelySetCrossModItem(orchidMod, "SunRay", npcString, 0.14f);
 					NPCHelper.SafelySetCrossModItem(orchidMod, "TempleWarhammer", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoGolem", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Golem, NPCString.Golem, ModContent.NPCType<Golem>());
 				if (customShops.TryGetValue(NPCString.Golem, out List<ShopItem> value))
@@ -1925,6 +1990,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "LightShow", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoEoL", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.HallowBoss, NPCString.EmpressOfLight, ModContent.NPCType<EmpressOfLight>());
 				if (customShops.TryGetValue(NPCString.EmpressOfLight, out List<ShopItem> value))
 				{
@@ -2013,6 +2082,10 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "Cyclone", npcString);
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "DukesTusk", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoDukeFishron", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.DukeFishron, NPCString.DukeFishron, ModContent.NPCType<DukeFishron>());
 				if (customShops.TryGetValue(NPCString.DukeFishron, out List<ShopItem> value))
@@ -2155,6 +2228,12 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(vitalityMod, "DragonDagger", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoDarkMage", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoOgre", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoBetsy", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.DD2Betsy, NPCString.Betsy, ModContent.NPCType<Betsy>());
 				if (customShops.TryGetValue(NPCString.Betsy, out List<ShopItem> value))
 				{
@@ -2280,6 +2359,14 @@ namespace BossesAsNPCs.NPCs
 					NPCHelper.SafelySetCrossModItem(starsAbove, "PearlescentOrb", npcString);
 					NPCHelper.SafelySetCrossModItem(starsAbove, "ResonanceGem", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoLunaticCultist", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPillarSolar", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPillarVortex", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPillarNebula", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPillarStardust", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.CultistBoss, NPCString.LunaticCultist, ModContent.NPCType<LunaticCultist>());
 				if (customShops.TryGetValue(NPCString.LunaticCultist, out List<ShopItem> value))
 				{
@@ -2396,6 +2483,10 @@ namespace BossesAsNPCs.NPCs
 				if (ModLoader.TryGetMod("StarsAbove", out Mod starsAbove) && InternalCrossModSupportList.StarsAbove)
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "PearlescentOrb", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoMoonLord", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.MoonLordCore, NPCString.MoonLord, ModContent.NPCType<MoonLord>());
 				if (customShops.TryGetValue(NPCString.MoonLord, out List<ShopItem> value))
@@ -2752,6 +2843,11 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "GuppyHead", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoMourningWood", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoPumpking", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.MourningWood, NPCString.Pumpking, ModContent.NPCType<Pumpking>());
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Pumpking, NPCString.Pumpking, ModContent.NPCType<Pumpking>());
 				if (customShops.TryGetValue(NPCString.Pumpking, out List<ShopItem> value))
@@ -2883,6 +2979,12 @@ namespace BossesAsNPCs.NPCs
 				{
 					NPCHelper.SafelySetCrossModItem(starsAbove, "GuppyHead", npcString);
 				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoEverscream", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoSantaNkOne", npcString, 10000);
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoIceQueen", npcString, 10000);
+				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.Everscream, NPCString.IceQueen, ModContent.NPCType<IceQueen>());
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.SantaNK1, NPCString.IceQueen, ModContent.NPCType<IceQueen>());
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.IceQueen, NPCString.IceQueen, ModContent.NPCType<IceQueen>());
@@ -2991,6 +3093,10 @@ namespace BossesAsNPCs.NPCs
 				if (ModLoader.TryGetMod("Avalon", out Mod avalon) && InternalCrossModSupportList.Avalon)
 				{
 					NPCHelper.SafelySetCrossModItem(avalon, "StaminaCrystal", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoMartianSaucer", npcString, 10000);
 				}
 				GenerateShops.GenerateDropsToAddToTheShops(NPCID.MartianSaucerCore, NPCString.MartianSaucer, ModContent.NPCType<MartianSaucer>());
 				if (customShops.TryGetValue(NPCString.MartianSaucer, out List<ShopItem> value))
@@ -3184,6 +3290,10 @@ namespace BossesAsNPCs.NPCs
 				if (ModLoader.TryGetMod("SOTS", out Mod secretsOfTheShadows) && InternalCrossModSupportList.SOTS)
 				{
 					NPCHelper.SafelySetCrossModItem(secretsOfTheShadows, "Chocolate", npcString);
+				}
+				if (ModLoader.TryGetMod("TerraFumoverse", out Mod terraFumoverse) && InternalCrossModSupportList.TerraFumoverse)
+				{
+					NPCHelper.SafelySetCrossModItem(terraFumoverse, "FumoDutchman", npcString, 10000);
 				}
 				if (customShops.TryGetValue(NPCString.Pirate, out List<ShopItem> value))
 				{
