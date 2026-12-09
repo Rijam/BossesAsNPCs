@@ -32,6 +32,7 @@ namespace BossesAsNPCs.CrossMod
 		public static bool TheConfectionRebirth = true;
 		public static bool CrystiliumMod = true;
 		public static bool TheDepths = true;
+		public static bool TerraFumoverse = true;
 
 		// Other uses that doesn't include shop items
 		public static bool Wikithis = true;

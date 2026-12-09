@@ -263,3 +263,6 @@
 	  * Made the Occultist and Eater of Worlds like each other.
 	  * Made the Harvester and Brain of Cthulhu like each other.
 	* Added support for NPC Log by Diyllan is Withering (your mod calls are broken. I had to do it the hard way)
+
+0.2.16 - Update 31 (December 8, 2026)
+	* Added support for The Terra-Fumoverse
